@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug PDF",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/pdf.py",
+            "args": [
+                "${workspaceFolder}/ept.pdf"
+            ],
+            "console": "integratedTerminal"
+        }
+    ]
+}
